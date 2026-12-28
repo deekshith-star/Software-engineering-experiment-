@@ -1,0 +1,42 @@
+PS C:\Userslpclstudent_datalstudent_datallstudent_datallhelloworld\helloworld> mkdir helloworld
+Directory:C:\Userslpclstudent_datalstudent_dataLlstudent_dataLhelloworld\helloworld
+Mode
+d
+LastWriteTime
+07-12-202603:29 PM
+Length Name
+helloworld
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld helloworld> cd helloworld
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> git init -b master
+Initialized empty Git repository in C:/Users/pc/student_data/student_datal/student_datal/student_datd/helloworld/helloworld/.git/PS C:\Userslpcistudent_datalstudent_datallstudent_datal \helloworld\helloworld helloworld> git config user.name "Deekshith A S'
+Ps c:JUsers lpelstudent_datalstudent_datallstudent_datal helloworld\helloworld\helloworld> git config user.email "deekshithasdeekshi22@gmail.com'ps C: \Userslpclstudent_datalstudent_datallstudent_datal \helloworld\helloworld\helloworld> echo "#include <stdio.h>? "deeshithasdeekshi22@gmail.com PS C:JUserslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> cat file1.c
+#include <stdio.h>
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> git add file1.c
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> git commit -m "Inserted header file"
+[master (root-commit) 75e603b] Inserted header file
+1 file changed, o insertions(+)，0 deletions(-)
+create mode 100644 file1.c
+PS C: \Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\hel loworld> git branch feature-branch PS C: JUserslpclstudent_datalstudent_datallstudent_datal \helloworld\helloworld\ helloworld> git checkout feature-branch Switched to branch 'feature-branch'
+PS C:JUserslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> Add-Content file1.c 'int main() f printf("Hello")； return 0；子'
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld> cat file1.c
+#include <stdio.h>
+int main() f printf("Hello");return 0；子
+PS C:\UsersTpclstudent_datalstudent_datailstudent_datallhelloworld\helloworld\helloworld> git add file1.c
+PS C:IUserslpclstudent_datalstudent_datallstudent_dataL\helloworld\helloworld\helloworld> git commit -m "Inserted main function'
+[feature-branch c462dcf] Inserted main function
+1 file changed, 0 insertions(+),0 deletions(-)
+PS C:\Userslpclstudent_datalstudent_datallstudent_datallhelloworld\helloworld\helloworld> git checkout master Switched to branch'master'
+PS C:\Userslpclstudent_datalstudent_datallstudent_datallhelloworld\helloworld\helloworld> cat file1.c
+#include <stdio.h>
+PS C:JUserslpclstudent_datalstudent_datallstudent_dataLlhelloworld\helloworld\helloworld> git merge feature-branch
+Updating 75e603b..c462dc1
+Fast-forward
+filel.c I Bin 42 -> 128 bytes
+1 file changed, 0 insertions(+)，0 deletions(-)
+PS C:\Userslpclstudent_datalstudent_datallstudent_datallhelloworld\helloworld\helloworld> cat filel.c
+#include <stdio.h>
+PS C:\Userslpclstudent_datals udent_datallstudent_datallhelloworld\helloworld\helloworld> git log | --onnline --all --graph
+PS C:\Userslpclstdcdaaaalcaletudeat_datalvaecortt_detlovorine mastet
+6b2acf4 (HEAD -> master, feature-branch) Inserted main function
+央 75e603b Inserted header file
+PS C:\Userslpclstudent_datalstudent_datallstudent_datal\helloworld\helloworld\helloworld>
