@@ -1,0 +1,49 @@
+PS C:\Userslpc>
+PS C:IUserslpc>
+PS C:\Userslpc> cd $HOME
+PS
+C:\Userslpc> mkdir akshaykumar
+Directory: C:\Userslpc
+Mode
+LastwriteTime
+07-12-202603:59 PM
+Length Name
+akshavkumar
+PS C:\Userslpc> cd akshaykumar
+PS C: \Userslpclakshaykumar> git config --global user.name "Deekshith A S"
+PS C:\Userslpclakshaykumar> git config --global user.email "deekshithasdeekshi22@gmail.com"
+PS C:\Userslpclakshaykumar> git clone https://github.com/kushith/sample-project.git Cloning into 'sample-project'...
+remote:Enumerating objects:3, done.
+remote:Counting objects:100%(3/3), done.
+remote:Total 3 (delta 0),reused 0 (delta 0),pack-reused 0 (from 0)Receiving objects:100%(3/3),done.
+PS C:\Userslpclakshaykumar> cd sample-project PS C: \Userslpclakshaykumarlsample-project> ls
+Directory:C:\UserslpclakshaykumarIsample-project
+Mode LastlriteTime Length Name
+--
+-a----07-12-202604:07 PM 10 README.md
+PS C:\Userslpclakshaykumarlsample-project> git remote -V
+origin https://github.com/kushith/sample-project.git (fetch)
+origin https://github.com/kushith/sample-project.git (push)
+PS C:\Usersipclakshaykumarlsample-project> print("Hello World") > helloworld.py
+PS C:lUserslpclakshaykumarlsample-project> cat helloworld.py
+print("Hello World")
+PS C:\Userslpclakshaykumarlsample-project> git add helloworld.py
+PS C: \Userslpclakshaykumarlsample-project> git commit -m "Inserted hello world to file"
+[main 556e723] Inserted hello world to file 1 file changed, o insertions(+)， 0 deletions(-)create mode 100644 helloworld.py
+PS C:\Userslpclakshaykumarlsample-project> git log --oneline
+556e723 (HEAD -> main) Inserted hello world to file
+4e3b72d (origin/main, origin/HEAD) Create README.md
+PS C:\Userslpclakshaykumarlsample-project> git pranch --show-current
+main
+PS C:\Userslpclakshaykumarlsample-project> git push origin main Enumerating objects:4, done.
+Counting objects:100%(4/4), done.
+Delta compression using up to 12 threads Compressing objects:100%(2/2), done.
+Writing objects: 100%(3/3), 341 bytes | 341.00 KiB/s, done.Total 3 (delta o), reused o'(delta 0), pack-reused 0 (from 0)Ta https://github.com/kushith/sample-project.git
+4e3b72d..556e723 main -> main
+PS C:\Userslpclakshaykumarlsample-project> git push origin master
+error: src refspec master does not match any
+error:failed to push some refs to 'https:i/github.com/kushith/sample-project.git'
+PS C:\Users\pclakshaykumarlsample-project> git branch
+PS c:NUserslpclakshaykumarlsample-project> git push origin main
+Everything up-to-date
+psc!TUsersipcTakshaykumarlsample-project>
