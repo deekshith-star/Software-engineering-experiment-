@@ -1,0 +1,74 @@
+diff --git a/addition.py b/addition.py
+index 1eBeBe8..3c92772
+Binary files a/addition-py and b/addition.py differ
+PS C:NUserslpelexper7: Add-Content addition.py "sum_result = float(num1) + float(nun2)"
+PS C: \Userslpclexper7> git add addition.py
+PS C:\Userslpclexper7> git commit -m "Perform Addition"
+[main 9d59dS2] Perform Addition
+lI file changed, e insertions(+), θ deletions(-)
+PS C:\Userslpclexper7> git tag Addition
+PS C:lUserslpclexper7> git tag
+Addition
+input_statement
+PS C: \Userslpclexper7> git show Addition
+commit 9dS9ds2e528b5a2f6Sbd5d89a477b7d72b0b0779d1 (HEAD -> main, tag: Addition)
+Author:Deekshith A S cdeekshithasdeekshi22@gmail.com>
+Date: Mon Dec 716:30:082026 +0530
+Perform Addition
+diff --git a/addition.py b/addition.py
+index 3c92772..30a6368100644
+Binary files a/addition.py and b/addition.py differ
+PS C:fUserslpclexper7> Add-Content addition.py "print(f"The sum is fsum_resultj")"
+PS C: \Userslpclexper7> git add addition.py
+PS C:\Userslpclexper7> git commit -m "Print Result"
+[main a686Bdc] Print Result
+Ll file changed, θ insertions(+), θ deletions(-）
+PS C: \Userslpclexper7> git tag Result
+PS C: \Userslpclexper7> git tag
+Result
+input_statement
+PS C: \Userslpclexper7> git show Result
+commit a666BdcouSfeBa9f2617633a1666da732dofbaf19 (HEAD -> main, tag: Result)
+Author:Deekshith A S <deekshithasdeekshi22@gmail.com>
+Date: Mon Dec 716:30:332026 +0530
+Print Result
+diff --git a/addition.py b/addition.py
+index 30a6368..e15b118100644
+Binary files a/addition.py and b/addition.py differ
+PS C:\Users\pclexper7> cat addition.py
+numl -input(“Enter tao nunbers separated by a space: ").split()
+sum_result = float(num1) t float(num2)
+print(F"The"Sum is tsum_resuTty")
+PS C: JUserslpclexper7> python addition.py
+File "C:(Userslpclexper7Jaddition.py", line 1
++m
+AA
+SyntaxError: Non-UTF-8 code starting with 'lxff' in file C:(Userslpclexper7laddition.py on line 1, but no encoding declared; see https://peps.python.org/pep-0263/ for details
+PS C: \Userslpclexper7> Get-Content addition.py I Set-Content addition.py -Encoding utf8Set-Content :The process cannot access the file 'C:\Userslpclexper7laddition.py' because it is being used by another process.
+At line:1 char:27
++ Get-Content addition.py I Set-Content addition.py -Encoding utf8
++ CategoryInfo ：NotSpecified:(:) [Set-Content], IOExcpetion
++FullyQualifiedErrorId :System.I0.IOExcpation, Microsofl.PowerShell.Commands.SetConte
+PS C:\Userslpclexper7> Get-Content addition.py I Set-Content temp.py -Encoding utf8
+PS C:JUserslpelexper7> Hove-Item -Force temp.py addition.py
+PS C: JUserslpclexper7> cat addition.py
+()a7ds'(u :aaeds e fg pajeuedas suจqunu om? daวus. )andut : Tunu
+sum_result = float(num1) + float(num2)
+print(f"The sum is fsum_resultj")
+PS C: \Userslpclexper7> python addition.py
+Enter two numbers separated bya space:“10 20
+The sum is 30.0
+PS C:\Userslpclexper7> git status
+On branch main
+Changes not staged for commit:
+(use "git add <file>..." to update what will be comnitted)
+(use "git restore cfile>..." to discard changes in working directory)modified:addition.py
+no changes added to commit (use "git add” and/or "git commit -a")
+PS C:\UserslpclexperT> git add addition.py
+PS C: JUserslpclexper7>gt commit - "Fi file encoding to UTF-8"
+[main 8806c66] Fix file encoding to UTF-8
+irLe changea, "5 insertions(+), θ deletions(-)
+PS'C:\Userslpclexper7> git tag
+Addition
+Result
+input_statement
